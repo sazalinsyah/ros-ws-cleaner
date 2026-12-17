@@ -1,5 +1,5 @@
 # ros-ws-cleaner
-ros-ws-cleaner for cleaning the **~/catkin_ws/src** directory for ROS1 in Ubuntu 20.04 LTS with the **clean_ros_ws** instruction.
+ros-ws-cleaner for cleaning the **~/catkin_ws/src** directory for ROS1 (Noetic Ninjemys) in Ubuntu 20.04 LTS (Focal Fossa) with the **clean_ros_ws** instruction.
 
 ## Installing the .deb package: Instructions to run clean_ros_ws
 
@@ -11,7 +11,7 @@ Run the below instructions after downloading the .deb file at this URL _(version
 ### Verify installation:
 <code>$ which clean_ros_ws</code>
 
-### To fully clean your ROS1 ~/catkin_ws/src directory:
+### To fully clean your ROS1 (Noetic Ninjemys) ~/catkin_ws/src directory:
 <code>$ clean_ros_ws</code>
 
 ## Ensure that the script had removed ALL packages & files in the ~/catkin_ws/src directory, EXCEPT for these:

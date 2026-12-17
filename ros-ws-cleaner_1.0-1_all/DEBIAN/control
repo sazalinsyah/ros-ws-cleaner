@@ -1,0 +1,8 @@
+Package: ros-ws-cleaner
+Version: 1.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Sazalinsyah Razali <sazalinsyah@gmail.com>
+Depends: bash
+Description: Utility script to safely clean and remove ALL ROS 1 packages and file in the catkin workspaces, EXCEPT for these 4 packages and 1 file: turtlebot3, turtlebot3_msgs, turtlebot3_simulations, DynamixelSDK, CMakeLists.txt
